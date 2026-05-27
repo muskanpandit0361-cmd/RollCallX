@@ -1,0 +1,40 @@
+# --- Python & Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+.env
+db.sqlite3
+/backend/db.sqlite3
+/backend/.env
+venv/
+.venv/
+env/
+ENV/
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# --- Node & React (Frontend) ---
+node_modules/
+/frontend/node_modules/
+dist/
+/frontend/dist/
+dist-ssr/
+/frontend/dist-ssr/
+*.local
+.env.local
+.env.*.local
+
+# --- IDEs & OS Files ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
